@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "waSum",
+  "version": "0.1",
+  "description": "Summarizes unread WhatsApp Web group messages using AI.",
+
+
+  "action": {
+    "default_title": "waSum",
+    "default_popup" : "popup.html"
+  },
+
+  "content_scripts": [
+    {
+    
+    "matches": ["https://web.whatsapp.com/*"],
+    "js" : ["content.js"]
+    }
+  ],
+
+  "host_permissions": ["https://web.whatsapp.com/*"]
+
+}
